@@ -1,0 +1,13 @@
+Headache Journal – Paket zum eigenen Hosten (offline-fähige Web-App)
+
+Inhalt: index.html (die App), manifest.webmanifest, sw.js (Offline-Cache), Icons.
+
+Kostenlos veröffentlichen, z. B. mit GitHub Pages:
+1. Kostenloses Konto auf github.com anlegen (einmalig, nur für das Hosting).
+2. Neues öffentliches Repository erstellen, alle Dateien dieses Ordners hochladen ("Add file > Upload files").
+3. Settings > Pages > Branch "main" / Ordner "/ (root)" > Save.
+4. Nach ca. 1 Minute ist die App unter https://<name>.github.io/<repo>/ erreichbar.
+
+Auf dem iPhone: Adresse in Safari öffnen > Teilen > "Zum Home-Bildschirm".
+Deine Gesundheitsdaten werden NICHT hochgeladen – sie bleiben im Speicher der App auf deinem iPhone.
+Regelmäßig unter "Daten & Einstellungen" ein Backup (optional mit Passwort) in iCloud Drive sichern.
